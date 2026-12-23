@@ -1,0 +1,11 @@
+export const CATEGORIES=['All','Tech','Fashion','Driver','Sales','Teaching','Marketing','Finance','Health','Hospitality','Design','Engineering'];
+export const LOCATIONS=['All Locations','Lagos','Abuja','Port Harcourt','Kano','Enugu','Ibadan','Benin','Kaduna','Remote'];
+// NOTE: If you already have your own jobs.js with 18-24 jobs, REPLACE this file with yours — same exports (JOBS, CATEGORIES, LOCATIONS). Nothing else breaks.
+export const JOBS=[
+{id:1,title:'Frontend Developer',company:'PayNest',category:'Tech',location:'Lagos',type:'Full-time',salary:680000,featured:true,posted:'2h ago',views:124,tags:['Tech','Full-time','Lagos'],desc:'We are hiring a Frontend Developer at PayNest.',req:['React','Good communication','Ready to resume ASAP']},
+{id:2,title:'Professional Driver',company:'SwiftRide',category:'Driver',location:'Lagos',type:'Full-time',salary:190000,featured:false,posted:'5h ago',views:89,tags:['Driver','Full-time','Lagos'],desc:'We are hiring a Professional Driver at SwiftRide.',req:['Valid licence','Good communication','Ready to resume ASAP']},
+{id:3,title:'Registered Nurse',company:'HealthPlus',category:'Health',location:'Abuja',type:'Full-time',salary:280000,featured:true,posted:'1d ago',views:210,tags:['Health','Full-time','Abuja'],desc:'We are hiring a Registered Nurse at HealthPlus.',req:['RN licence','Patient care','Ready to resume ASAP']},
+{id:4,title:'Sales Executive',company:'CrestBank',category:'Sales',location:'Lagos',type:'Full-time',salary:250000,featured:false,posted:'1d ago',views:76,tags:['Sales','Full-time','Lagos'],desc:'We are hiring a Sales Executive at CrestBank.',req:['Good communication','Target driven']},
+{id:5,title:'Fashion Designer',company:'StyleHouse',category:'Fashion',location:'Lagos',type:'Full-time',salary:180000,featured:false,posted:'2d ago',views:54,tags:['Fashion','Full-time','Lagos'],desc:'We are hiring a Fashion Designer at StyleHouse.',req:['Sewing','Design sense']},
+{id:6,title:'Teacher',company:'EduBright',category:'Teaching',location:'Abuja',type:'Full-time',salary:150000,featured:false,posted:'2d ago',views:98,tags:['Teaching','Full-time','Abuja'],desc:'We are hiring a Teacher at EduBright.',req:['B.Ed','Classroom management']},
+];
