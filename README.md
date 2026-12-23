@@ -1,19 +1,35 @@
-# WorkNaija 🇳🇬 — V8 Professional
+# WorkNaija NG
 
-Big job platform for Nigeria — like LinkedIn + Jobberman for Naija.
+Nigeria's professional job platform connecting job seekers and employers.
 
-## What is new in V8 (nothing old removed)
-1. Professional folder structure (pages / components / context / services)
-2. Strict registration: Supabase email OTP 6-digit code verification
-3. Recruiter posts job -> Seeker sees it instantly (Supabase Realtime + shared JobsContext)
-4. Settings all working: profile, password, notifications, email notifications via Supabase Edge Function / Resend
+## Live Demo
+
+https://worknaija-v8-professional.vercel.app
+
+## Features
+
+- Strict registration with Supabase email OTP 8-digit code verification
+- Recruiter posts a job and seekers see it instantly with Supabase Realtime
+- Shared JobsContext for live job updates across the app
+- Email notifications via Supabase Edge Function and Resend
+- Working settings for profile, password, and notifications
+- Professional folder structure: pages, components, context, and services
+
+## Tech Stack
+
+- React
+- Vite
+- Supabase Auth, Database, Realtime, and Edge Functions
+- Resend for email notifications
+- Vercel for deployment
 
 ## Setup
-1. npm install
-2. Copy .env.example to .env and put your Supabase URL + ANON key (the 2 keys you already pasted)
-3. In Supabase Dashboard > SQL Editor, run supabase/schema.sql
-4. In Supabase Dashboard > Authentication > Providers > Email: enable Email + Confirm email OFF if you use OTP code flow, or keep ON — our VerifyEmail page handles both.
-5. npm run dev
 
-## Structure
-See src/ — App.jsx is now only routing. All old V7 UI/logic lives in pages/ + components/ unchanged in behaviour.
+1. Run `npm install`
+2. Copy `.env.example` to `.env` and add your Supabase URL and anon key
+3. Run `supabase/schema.sql` in the Supabase SQL Editor
+4. Run `npm run dev`
+
+## Author
+
+Built by Badmus Ismail
